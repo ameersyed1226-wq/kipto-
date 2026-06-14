@@ -1,0 +1,6 @@
+{
+  "name": "KIPTO",
+  "description": "KIPTO is a premium web development and AI applications agency crafting responsive user experiences and scalable full-stack solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

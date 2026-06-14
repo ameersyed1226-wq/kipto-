@@ -1,0 +1,364 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-teal: rgb(12, 75, 90);
+  --color-accent-teal: rgba(12, 75, 90, 0.85);
+  --color-light-background: #ffffff;
+}
+
+/* Global brand theme adjustments */
+:root {
+  --teal-brand: rgb(12, 75, 90);
+  --teal-light: rgba(12, 75, 90, 0.08);
+  --teal-accent: rgb(24, 110, 130);
+  --white: #ffffff;
+  --offwhite: #f8fafc;
+  --dark-text: #000000;
+  --medium-text: #050505;
+  --light-text: #111111;
+  --border-light: rgba(12, 75, 90, 0.18);
+  --nav-bg: rgba(255, 255, 255, 0.85);
+  --badge-bg: rgba(12, 75, 90, 0.06);
+  --badge-border: rgba(12, 75, 90, 0.2);
+  --input-bg: #ffffff;
+}
+
+/* Elegant dark-mode token values */
+.dark-mode {
+  --teal-brand: rgb(45, 175, 195);
+  --teal-light: rgba(45, 175, 195, 0.12);
+  --teal-accent: rgb(56, 189, 248);
+  --white: #0a0e1a;
+  --offwhite: #0f1527;
+  --dark-text: #ffffff;
+  --medium-text: #e2e8f0;
+  --light-text: #94a3b8;
+  --border-light: rgba(255, 255, 255, 0.15);
+  --nav-bg: rgba(10, 14, 26, 0.85);
+  --badge-bg: rgba(45, 175, 195, 0.1);
+  --badge-border: rgba(45, 175, 195, 0.3);
+  --input-bg: #131b2e;
+}
+
+/* Base Body Modifications */
+body, html {
+  background-color: var(--white) !important;
+  color: var(--dark-text) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Match the main background and text of the app */
+.min-h-screen.bg-\[\#0b0f19\] {
+  background-color: var(--white) !important;
+  color: var(--dark-text) !important;
+}
+
+/* Change abstract decorative neon background elements to soft light-teal bubbles */
+.blur-\[120px\], .blur-\[100px\], .blur-\[130px\] {
+  background-color: var(--teal-light) !important;
+}
+
+/* Sticky Navbar customization to light/dark mode */
+nav#navbar {
+  background-color: var(--nav-bg) !important;
+  backdrop-filter: blur(12px) !important;
+  border-bottom: 2px solid var(--border-light) !important;
+  transition: background-color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Navigation logo text and subheadings */
+nav#navbar a span.text-transparent {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  color: var(--teal-brand) !important;
+  font-weight: 800 !important;
+}
+nav#navbar span.text-cyan-400 {
+  color: var(--teal-accent) !important;
+}
+
+/* Menu navigation links */
+nav#navbar a.text-gray-400 {
+  color: var(--medium-text) !important;
+}
+nav#navbar a.text-gray-400:hover, 
+nav#navbar a.text-purple-400 {
+  color: var(--teal-brand) !important;
+}
+nav#navbar span.bg-gradient-to-r {
+  background: var(--teal-brand) !important;
+}
+
+/* Interactive & gradient button adjustments */
+.bg-gradient-to-r.from-purple-600.to-cyan-500,
+.bg-gradient-to-r.from-purple-600 {
+  background: var(--teal-brand) !important;
+  color: var(--white) !important;
+}
+.bg-gradient-to-r.from-purple-600.to-cyan-500:hover,
+.bg-gradient-to-r.from-purple-600:hover {
+  background: var(--teal-accent) !important;
+  opacity: 0.95;
+}
+
+/* Dev Portal toggle buttons */
+button.text-purple-300.bg-purple-950\/20 {
+  background-color: var(--badge-bg) !important;
+  border-color: var(--badge-border) !important;
+  color: var(--teal-brand) !important;
+}
+button.text-purple-300.bg-purple-950\/20:hover {
+  background-color: var(--teal-light) !important;
+  color: var(--teal-accent) !important;
+}
+
+/* Hero Section Headings & Paragraph Styling */
+h1 {
+  color: var(--teal-brand) !important;
+}
+h1 span.bg-gradient-to-r {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  color: var(--teal-accent) !important;
+}
+p.text-gray-400, p.text-gray-500 {
+  color: var(--medium-text) !important;
+}
+
+/* Sparkle badge and chips */
+.bg-purple-950\/40.border-purple-500\/30 {
+  background-color: var(--badge-bg) !important;
+  border-color: var(--badge-border) !important;
+}
+span.text-purple-200 {
+  color: var(--teal-brand) !important;
+}
+svg.text-cyan-400 {
+  color: var(--teal-accent) !important;
+}
+
+/* Hero buttons */
+a.bg-gray-900.border-gray-800 {
+  background-color: var(--white) !important;
+  border-color: var(--teal-brand) !important;
+  color: var(--teal-brand) !important;
+}
+a.bg-gray-900.border-gray-800:hover {
+  background-color: var(--teal-light) !important;
+}
+button.bg-cyan-950\/20.text-cyan-300 {
+  background-color: var(--badge-bg) !important;
+  border-color: var(--badge-border) !important;
+  color: var(--teal-brand) !important;
+}
+button.bg-cyan-950\/20.text-cyan-300:hover {
+  background-color: var(--teal-light) !important;
+}
+
+/* Hero Trust Metrics counters */
+span.text-white {
+  color: var(--teal-brand) !important;
+}
+span.text-gray-500 {
+  color: var(--light-text) !important;
+}
+
+/* Hero simulated IDE container visual */
+.lg\:col-span-5 div.bg-gray-900\/40 {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border-light) !important;
+  box-shadow: 0 10px 25px -5px rgba(12, 75, 90, 0.15) !important;
+}
+.lg\:col-span-5 div.bg-gray-950\/80 {
+  background-color: var(--offwhite) !important;
+  border-bottom: 1px solid var(--border-light) !important;
+}
+.lg\:col-span-5 span.text-gray-500 {
+  color: var(--light-text) !important;
+}
+.lg\:col-span-5 span.text-white {
+  color: var(--teal-brand) !important;
+}
+.lg\:col-span-5 .text-purple-400 {
+  color: var(--teal-brand) !important;
+}
+.lg\:col-span-5 .text-purple-300 {
+  color: var(--teal-accent) !important;
+}
+.lg\:col-span-5 .text-yellow-300 {
+  color: rgb(180, 83, 9) !important; /* Elegant amber text for strings in light mode */
+}
+.lg\:col-span-5 .text-emerald-400 {
+  color: rgb(21, 128, 61) !important; /* Deep forest green */
+}
+.lg\:col-span-5 .text-cyan-400 {
+  color: var(--teal-brand) !important;
+}
+.lg\:col-span-5 div.border-gray-900\/80 {
+  border-top: 1px solid var(--border-light) !important;
+}
+.lg\:col-span-5 div.bg-gray-950\/90 {
+  background-color: var(--offwhite) !important;
+  border: 1.5px solid var(--border-light) !important;
+}
+
+/* Card grids & info panels (About / Services / Portfolio) */
+.bg-\[\#0d1322\] {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border-light) !important;
+  box-shadow: 0 4px 15px -3px rgba(12, 75, 90, 0.05) !important;
+}
+.bg-\[\#090d16\] {
+  background-color: var(--offwhite) !important;
+  border: 1px dotted var(--border-light) !important;
+}
+.bg-\[\#0c101d\] {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border-light) !important;
+}
+.bg-\[\#121826\] {
+  background-color: var(--offwhite) !important;
+  border: 1px solid var(--border-light) !important;
+}
+.bg-\[\#141b2c\] {
+  background-color: var(--offwhite) !important;
+  border: 1px solid var(--border-light) !important;
+}
+.bg-\[\#0b101c\] {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+/* Selection and Hover styles */
+.hover\:border-purple-500\/20:hover,
+.hover\:border-purple-500\/40:hover,
+.hover\:border-indigo-500\/40:hover,
+.hover\:border-cyan-500\/40:hover,
+.hover\:border-pink-500\/40:hover,
+.hover\:border-emerald-500\/40:hover,
+.hover\:border-amber-500\/40:hover {
+  border-color: var(--teal-brand) !important;
+  box-shadow: 0 10px 20px -10px rgba(12, 75, 90, 0.15) !important;
+}
+
+/* Section specific styling */
+section.bg-gray-950\/40 {
+  background-color: var(--offwhite) !important;
+  border-top: 1px solid var(--border-light) !important;
+  border-bottom: 1px solid var(--border-light) !important;
+}
+
+/* Sub-headings, titles and generic containers */
+h2, h3, h4, h5 {
+  color: var(--teal-brand) !important;
+}
+
+/* Active navigation badge filter tag on portfolio */
+.bg-\[\#0d1322\] .bg-purple-600 {
+  background-color: var(--teal-brand) !important;
+  color: var(--white) !important;
+}
+
+/* Input Fields and Forms across Contact / Forms / Admin console */
+input, textarea, select {
+  background-color: var(--white) !important;
+  border: 1.5px solid var(--border-light) !important;
+  color: var(--dark-text) !important;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: var(--teal-brand) !important;
+  box-shadow: 0 0 0 2px rgba(12, 75, 90, 0.15) !important;
+}
+input::placeholder, textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Admin / Developer Console & Contact details design */
+div.lg\:col-span-5.bg-\[\#0d1322\] {
+  background-color: var(--white) !important;
+}
+div.lg\:col-span-7.bg-\[\#0d1322\] {
+  background-color: var(--white) !important;
+}
+section#admin-console {
+  background-color: var(--offwhite) !important;
+  border-top: 1px solid var(--border-light) !important;
+}
+section#admin-console h3,
+section#admin-console h4 {
+  color: var(--teal-brand) !important;
+}
+span.text-purple-400 {
+  color: var(--teal-brand) !important;
+}
+
+/* Feedbacks and Testimonials block layout */
+.border-gray-850 {
+  border-color: var(--border-light) !important;
+}
+.bg-gray-950 {
+  background-color: var(--offwhite) !important;
+}
+
+/* Footers */
+footer {
+  background-color: var(--white) !important;
+  border-top: 2px solid var(--border-light) !important;
+  color: var(--medium-text) !important;
+}
+footer span, footer a {
+  color: var(--light-text) !important;
+}
+footer a:hover {
+  color: var(--teal-brand) !important;
+}
+
+/* Interactive floating chat widget */
+div.fixed.bottom-6.right-6 {
+  z-index: 50 !important;
+}
+/* Chatbot toggler button */
+button.bg-purple-600, button.bg-purple-500 {
+  background-color: var(--teal-brand) !important;
+}
+button.bg-purple-600:hover, button.bg-purple-500:hover {
+  background-color: var(--teal-accent) !important;
+}
+/* Chat window */
+div.w-96.bg-gray-950\/95 {
+  background-color: var(--white) !important;
+  border: 1.5px solid var(--border-light) !important;
+  box-shadow: 0 10px 30px -5px rgba(12, 75, 90, 0.25) !important;
+}
+/* Chat messages container and inputs */
+div.bg-[#141b2c] {
+  background-color: var(--offwhite) !important;
+}
+div.text-gray-100 {
+  color: var(--dark-text) !important;
+}
+div.bg-gray-900 {
+  background-color: var(--white) !important;
+}
+span.text-gray-300 {
+  color: var(--dark-text) !important;
+}
+
+/* Text selections colors */
+::selection {
+  background-color: rgba(12, 75, 90, 0.2) !important;
+  color: var(--teal-brand) !important;
+}
+
+/* Ensure all text classes that used to be light black/gray are rendered in robust crisp deep black */
+.text-gray-100, .text-gray-200, .text-gray-300, .text-gray-400, .text-gray-500, .text-gray-600, .text-slate-400, .text-slate-500, .text-zinc-400, .text-zinc-500 {
+  color: var(--dark-text) !important;
+}
+
+/* Make sure text elements in cards and lists stand out with deep rich charcoal/black */
+p, span, label, input, textarea, select {
+  color: var(--medium-text);
+}
+
